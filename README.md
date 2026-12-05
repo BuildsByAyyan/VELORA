@@ -14,6 +14,6 @@ VELORA is a multi-page static business website designed for a modern clothing br
 - **CSS3** – Custom styling, Flexbox/Grid layouts, hover animations, and responsive media queries.
 
 ## Group Members
-- Ayyan Amir (26F-0053)
+- Ayyan Amir (26F-0058)
 - Muhammad Ibrahim (26F-0007)
 - Usman Saleem (26F-0050)
